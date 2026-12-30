@@ -404,7 +404,6 @@ h2 {
 }
 .timeline-item:last-child { padding: 0; border: 0; }
 .timeline-date { color: var(--heading); font-style: italic; }
-.timeline-date small { color: var(--muted); font-style: normal; font-size: 0.88rem; }
 #experience .timeline-item:first-child .timeline-date { color: var(--accent-dark); font-weight: 700; }
 .timeline-item h3 { margin: 0 0 0.18rem; color: var(--heading); font-size: 1.04rem; }
 .timeline-item p { margin: 0; }
@@ -480,8 +479,6 @@ h2 {
   .all-link { white-space: normal; }
   .news-list li { gap: 0.4rem; }
   .timeline-item { grid-template-columns: 1fr; gap: 0.15rem; }
-  .timeline-date br { display: none; }
-  .timeline-date small { margin-left: 0.6rem; }
   .badge { left: -0.35rem; max-width: calc(100% - 0.2rem); font-size: 0.7rem; white-space: normal; }
 }
 
