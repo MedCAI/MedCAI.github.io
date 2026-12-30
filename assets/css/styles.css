@@ -273,6 +273,7 @@ h2 {
 }
 
 .publication:last-child { border-bottom: 0; }
+.publication[id] { scroll-margin-top: var(--header-height); }
 
 .pub-figure {
   position: relative;

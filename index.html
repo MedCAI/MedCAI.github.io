@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Linghan Cai leads a research team in computational pathology and multimodal medical AI. Explore our work and get in touch about joining the team or collaborating.">
+    <meta name="description" content="Linghan Cai studies foundation models and agentic discovery in medical imaging and computational pathology. Get in touch to discuss research ideas, clinical questions, or collaborations.">
     <meta name="theme-color" content="#214b82">
     <meta property="og:title" content="Linghan Cai | Computational Pathology &amp; Medical AI">
-    <meta property="og:description" content="Explore the work of Linghan Cai’s team in computational pathology and multimodal medical AI, and get in touch about working together.">
+    <meta property="og:description" content="Linghan Cai’s research on foundation models, agentic discovery, and the spatial biology of cancer.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://medcai.github.io/">
     <meta property="og:image" content="https://medcai.github.io/assets/img/profile.jpg">
     <title>Linghan Cai | Computational Pathology &amp; Medical AI</title>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261230-1">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261230-2">
     <script src="assets/js/main.js?v=20260807-1" defer></script>
   </head>
   <body>
@@ -55,13 +55,18 @@
           <h2>Computational Pathology &amp; Medical AI</h2>
           <div class="about-copy">
             <p>
-              I lead a research team working on <strong>computational pathology</strong> and <strong>multimodal medical AI</strong>.
-              We study how the arrangement of cells in a tumor relates to cancer progression.
+              Imagine two tumors with the same number of immune cells. In one, the cells cluster at the boundary.
+              In the other, they penetrate deep into the tumor. <strong>Could that difference help explain why one patient lives longer?</strong>
             </p>
             <p>
-              We build AI agents that navigate whole-slide images and show pathologists which regions support a prediction.
-              We also combine tissue images with molecular measurements and clinical data to study how immune cells
-              are organized around tumors.
+              I study <strong>foundation models</strong> and <strong>agentic discovery</strong> in medical imaging and computational pathology.
+              My goal is to build agents that can spot patterns like this across thousands of slides, propose a biological
+              explanation, and actively search for cases that contradict it.
+            </p>
+            <p>
+              My work spans how agents decide where to look on a slide (<a href="#pathagent">PathAgent</a>),
+              how to map gene and protein expression in individual cells (<a href="#step">STEP</a>),
+              and how immune cell neighborhoods relate to survival in liver cancer (<a href="#hccexplorer">HCCExplorer</a>).
             </p>
             <p class="venue-line">
               My work has appeared in <em>Nature Genetics</em>, <em>The Lancet Digital Health</em>,
@@ -69,12 +74,18 @@
             </p>
           </div>
           <section id="contact" class="contact-panel" aria-labelledby="contact-title">
-            <h3 id="contact-title">Work with us</h3>
+            <h3 id="contact-title">Let’s talk research</h3>
             <p>
-              If you’re interested in <a href="mailto:cailh@stu.hit.edu.cn?subject=Joining%20the%20research%20team">joining the team</a>,
-              tell me a little about your background and a question you’d like to explore.
-              I also welcome <a href="mailto:cailh@stu.hit.edu.cn?subject=Research%20collaboration">collaboration ideas</a>
-              from clinicians and researchers.
+              If you’re curious about medical imaging or computational pathology, or have an idea for a
+              <a href="mailto:cailh@stu.hit.edu.cn?subject=Research%20collaboration">collaboration</a>, I’d love to hear from you.
+              If you’re a clinician, I’d be especially happy to discuss a
+              <a href="mailto:cailh@stu.hit.edu.cn?subject=Clinical%20research%20question">scientific question</a>
+              sparked by something you’ve seen in practice.
+            </p>
+            <p>
+              You’re also welcome to ask me about joining the
+              <a href="mailto:cailh@stu.hit.edu.cn?subject=HITSZ%20computational%20pathology%20inquiry">computational pathology team at HITSZ</a>
+              or the <a href="mailto:cailh@stu.hit.edu.cn?subject=NUS%20medical%20imaging%20inquiry">medical imaging team at NUS</a>.
             </p>
             <a class="contact-email" href="mailto:cailh@stu.hit.edu.cn">cailh@stu.hit.edu.cn</a>
           </section>
@@ -85,7 +96,7 @@
           <ul class="news-list">
             <li>
               <time datetime="2027-01">2027.01</time>
-              <span><strong>PhenoAgent</strong> has been accepted by <em>Cell Reports Medicine</em> (2027).</span>
+              <span><strong>PhenoAgent</strong> has been accepted by <em>Cell Reports Medicine</em> (2027). Congratulations to Hengrui Lou!</span>
             </li>
             <li>
               <time datetime="2026-12">2026.12</time>
@@ -93,7 +104,7 @@
             </li>
             <li>
               <time datetime="2026-12-02">2026.12</time>
-              <span><a href="https://www.nature.com/articles/s41588-026-02846-x" target="_blank" rel="noopener"><strong>STEP</strong></a> was published online in <em>Nature Genetics</em>. Congratulations to my fellow co-first authors, Zheqi Hu and Zirui Zhu!</span>
+              <span><a href="https://www.nature.com/articles/s41588-026-02846-x" target="_blank" rel="noopener"><strong>STEP</strong></a> was published online in <em>Nature Genetics</em>. Congratulations to Zheqi Hu and Zirui Zhu!</span>
             </li>
             <li>
               <time datetime="2026-10">2026.10</time>
@@ -124,7 +135,7 @@
             <div class="publication-field">
               <h3 class="publication-field-heading">🧬 Spatial Pathology &amp; Multimodal Cancer Analysis</h3>
               <div class="publication-list">
-                <article class="publication">
+                <article class="publication" id="step">
                   <a class="pub-figure" href="https://www.nature.com/articles/s41588-026-02846-x" target="_blank" rel="noopener" aria-label="Open STEP paper">
                     <span class="badge badge-conference">Nature Genetics</span>
                     <img src="assets/img/step-framework.jpg" alt="STEP framework for single-cell whole-transcriptome spatial analysis" loading="lazy">
@@ -160,7 +171,7 @@
                   </div>
                 </article>
 
-                <article class="publication">
+                <article class="publication" id="hccexplorer">
                   <a class="pub-figure" href="https://github.com/MedCAI/HCCExplorer" target="_blank" rel="noopener" aria-label="Open HCCExplorer project">
                     <span class="badge badge-conference">In revision · Science Advances</span>
                     <img src="assets/img/hccexplorer-framework.png" alt="HCCExplorer framework for virtual multiplex immunofluorescence and spatial survival analysis" loading="lazy">
@@ -201,7 +212,7 @@
             <div class="publication-field">
               <h3 class="publication-field-heading">🤖 Pathology Foundation Models &amp; Agents</h3>
               <div class="publication-list">
-                <article class="publication">
+                <article class="publication" id="pathagent">
                   <a class="pub-figure" href="https://arxiv.org/abs/2511.17052" target="_blank" rel="noopener" aria-label="Open PathAgent paper">
                     <span class="badge badge-conference">ECCV</span>
                     <img src="assets/img/pathagent-framework.png" alt="PathAgent iterative reasoning, navigation, and evidence retrieval workflow" loading="lazy">
@@ -289,8 +300,8 @@
               <h3>🧬 Multimodal Medical AI</h3>
               <p class="focus-subtitle">Connecting complementary clinical, imaging, pathological, and molecular evidence.</p>
               <p>
-                We develop models that integrate clinical variables, radiology, histopathology, and gene expression for
-                cancer diagnosis and prognosis. We study how each type of data changes a model’s prediction for an individual patient.
+                I study when a molecular measurement changes the interpretation of a tissue image, and when
+                the image alone captures enough information to make a useful prediction.
               </p>
               <p>
                 <strong>SuRImage</strong> studies smartphone-based intraoperative assessment, while
@@ -302,8 +313,8 @@
               <h3>🔬 Computational Pathology</h3>
               <p class="focus-subtitle">Learning from gigapixel slides under weak supervision while preserving interpretable morphology.</p>
               <p>
-                Our work covers whole-slide preprocessing, multiple instance learning, nuclei analysis, spatial modeling,
-                and biomarker discovery. We study which local tissue features support predictions about an entire slide.
+                I study what a model trained with a single label for an entire slide can learn about individual cells
+                and tissue regions. A central question is whether the regions it highlights contain the features a pathologist would look for.
               </p>
               <p>
                 <strong>AttriMIL</strong> revisits attention-based MIL through instance attributes, and related projects
@@ -311,11 +322,12 @@
               </p>
             </article>
             <article class="focus-item">
-              <h3>🤖 AI Agents for Pathology</h3>
-              <p class="focus-subtitle">Turning static prediction into active, cross-scale, evidence-grounded analysis.</p>
+              <h3>🤖 Foundation Models &amp; Agentic Discovery</h3>
+              <p class="focus-subtitle">How should an agent decide what evidence to seek next?</p>
               <p>
-                We build agents that choose where to look on a slide and when to zoom in. Pathologists can then review
-                the regions the agent examined and the evidence it used to reach a conclusion.
+                I study how agents use pathology foundation models to navigate gigapixel slides. A low-power view
+                might reveal an unusual tumor boundary. An agent can then zoom in to examine the cells along it
+                and show a pathologist exactly which regions informed its interpretation.
               </p>
               <p>
                 <strong>PathAgent</strong>, <strong>PathReasoner-R1</strong>, and <strong>PathScale-R1</strong> explore
