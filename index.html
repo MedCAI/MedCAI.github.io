@@ -11,7 +11,7 @@
     <meta property="og:url" content="https://medcai.github.io/">
     <meta property="og:image" content="https://medcai.github.io/assets/img/profile.jpg">
     <title>Linghan Cai | Computational Pathology &amp; Medical AI</title>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261230-2">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261230-3">
     <script src="assets/js/main.js?v=20260807-1" defer></script>
   </head>
   <body>
@@ -24,8 +24,8 @@
         <div class="nav-links">
           <a href="#about">About</a>
           <a href="#news">News</a>
-          <a href="#publications">Publications</a>
           <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#visitors">Site Visitors</a>
@@ -59,9 +59,10 @@
               In the other, they penetrate deep into the tumor. <strong>Could that difference help explain why one patient lives longer?</strong>
             </p>
             <p>
-              I study <strong>foundation models</strong> and <strong>agentic discovery</strong> in medical imaging and computational pathology.
-              My goal is to build agents that can spot patterns like this across thousands of slides, propose a biological
-              explanation, and actively search for cases that contradict it.
+              My current focus is <strong>agentic discovery</strong> in medical imaging and computational pathology.
+              I combine <strong>foundation models</strong> with specialized <strong>AI tools</strong> to build agents
+              that can spot patterns like this across thousands of slides, propose a biological explanation,
+              and search for cases that contradict it.
             </p>
             <p>
               My work spans how agents decide where to look on a slide (<a href="#pathagent">PathAgent</a>),
@@ -119,6 +120,46 @@
               <span><a href="https://github.com/MedCAI/SuRImage" target="_blank" rel="noopener"><strong>SuRImage</strong></a> was accepted by <em>The Lancet Digital Health</em>. Congratulations to Lintong Yao!</span>
             </li>
           </ul>
+        </section>
+
+        <section id="research" class="section">
+          <h2><span aria-hidden="true">🔬</span> Research</h2>
+          <div class="focus-list">
+            <article class="focus-item">
+              <h3>Agentic Discovery in Medical Imaging</h3>
+              <p>
+                I study how AI agents can turn a clinical observation into a testable hypothesis.
+                <strong>Foundation models</strong> help an agent find similar tissue patterns across patients.
+                The agent then chooses which <strong>AI tools</strong> to use, what to measure, and which cases
+                might challenge its explanation.
+              </p>
+            </article>
+            <article class="focus-item">
+              <h3>Which tool should the agent use next?</h3>
+              <p>
+                Consider a dense band of cells along a tumor boundary. An agent could zoom in to inspect cell morphology,
+                use a segmentation model to measure distances from the boundary, or consult spatial gene expression data
+                to identify the cells. Each choice answers a different question.
+              </p>
+              <p>
+                <a href="#pathagent">PathAgent</a> explores how agents navigate slides across magnifications.
+                <a href="https://github.com/G14nTDo4/SWAN" target="_blank" rel="noopener">SWAN</a> lets researchers compare
+                how different agents approach the same slide.
+              </p>
+            </article>
+            <article class="focus-item">
+              <h3>What evidence would change the agent’s mind?</h3>
+              <p>
+                Suppose the agent links that band of cells to longer survival. Is the signal in <em>where</em> the cells
+                are, or simply <em>how many</em> there are? I want agents to seek out tumors with similar cell counts
+                but different spatial patterns, then test whether the association holds in a second hospital’s data.
+              </p>
+              <p>
+                This question draws on my work mapping molecular signals to individual cells with <a href="#step">STEP</a>
+                and studying immune cell neighborhoods in liver cancer with <a href="#hccexplorer">HCCExplorer</a>.
+              </p>
+            </article>
+          </div>
         </section>
 
         <section id="publications" class="section">
@@ -293,81 +334,31 @@
           </div>
         </section>
 
-        <section id="research" class="section">
-          <h2><span aria-hidden="true">🔬</span> Research</h2>
-          <div class="focus-list">
-            <article class="focus-item">
-              <h3>🧬 Multimodal Medical AI</h3>
-              <p class="focus-subtitle">Connecting complementary clinical, imaging, pathological, and molecular evidence.</p>
-              <p>
-                I study when a molecular measurement changes the interpretation of a tissue image, and when
-                the image alone captures enough information to make a useful prediction.
-              </p>
-              <p>
-                <strong>SuRImage</strong> studies smartphone-based intraoperative assessment, while
-                <strong>HCCExplorer</strong> connects routine H&amp;E, virtual multiplex immunofluorescence, graph learning,
-                and spatial immune biomarkers.
-              </p>
-            </article>
-            <article class="focus-item">
-              <h3>🔬 Computational Pathology</h3>
-              <p class="focus-subtitle">Learning from gigapixel slides under weak supervision while preserving interpretable morphology.</p>
-              <p>
-                I study what a model trained with a single label for an entire slide can learn about individual cells
-                and tissue regions. A central question is whether the regions it highlights contain the features a pathologist would look for.
-              </p>
-              <p>
-                <strong>AttriMIL</strong> revisits attention-based MIL through instance attributes, and related projects
-                study weakly supervised nuclei segmentation, spatial transcriptomics, and pathology-genomics survival analysis.
-              </p>
-            </article>
-            <article class="focus-item">
-              <h3>🤖 Foundation Models &amp; Agentic Discovery</h3>
-              <p class="focus-subtitle">How should an agent decide what evidence to seek next?</p>
-              <p>
-                I study how agents use pathology foundation models to navigate gigapixel slides. A low-power view
-                might reveal an unusual tumor boundary. An agent can then zoom in to examine the cells along it
-                and show a pathologist exactly which regions informed its interpretation.
-              </p>
-              <p>
-                <strong>PathAgent</strong>, <strong>PathReasoner-R1</strong>, and <strong>PathScale-R1</strong> explore
-                interactive slide navigation, structured reasoning, and cross-scale pathology evaluation.
-              </p>
-            </article>
-            <article class="focus-item">
-              <h3>⚡ Earlier Foundation: Efficient Medical Vision</h3>
-              <p class="focus-subtitle">Efficient and data-efficient learning for segmentation and molecular prediction.</p>
-              <p>
-                In my earlier work, I developed lightweight and robust image-analysis models for polyp segmentation, multimodal
-                3D medical segmentation, and pathology-based molecular screening. These projects provide the efficiency
-                foundations for deploying richer multimodal and agentic systems.
-              </p>
-            </article>
-          </div>
-        </section>
-
         <section id="experience" class="section">
           <h2><span aria-hidden="true">🧭</span> Research Experience</h2>
           <div class="timeline">
             <article class="timeline-item">
-              <time class="timeline-date">2024.01 - Present</time>
+              <span class="timeline-date">Current</span>
               <div>
-                <h3>Multimodal Medical Data Fusion and Analysis</h3>
-                <p><strong>Project Lead.</strong> Integrating clinical information, radiomics, pathology, and gene expression for precise cancer diagnosis, prognosis, and spatial biomarker discovery.</p>
+                <h3>Agentic Discovery with Foundation Models and AI Tools</h3>
+                <p>I study how agents select and combine models for image retrieval, segmentation, and spatial analysis
+                  to test hypotheses and trace each finding back to the images and measurements that support it.</p>
               </div>
             </article>
             <article class="timeline-item">
-              <time class="timeline-date">2023.03 - Present</time>
+              <div class="timeline-date">Completed <br><small>Started <time datetime="2023-03">2023.03</time></small></div>
               <div>
                 <h3>AI-driven Computational Pathology</h3>
-                <p><strong>Project Lead.</strong> Building standardized digital-pathology pipelines and learning methods for weak supervision, nuclei analysis, whole-slide reasoning, and interpretable biomarker extraction.</p>
+                <p>As project lead, I developed methods for weakly supervised whole-slide analysis, nuclei segmentation,
+                  and identifying tissue features that explain slide-level predictions.</p>
               </div>
             </article>
             <article class="timeline-item">
-              <time class="timeline-date">2022.01 - 2025.12</time>
+              <span class="timeline-date"><time datetime="2022-01">2022.01</time> – <time datetime="2025-12">2025.12</time></span>
               <div>
                 <h3>Efficient and Robust Image Analysis</h3>
-                <p><strong>Core Contributor.</strong> Designing efficient deep-learning architectures for polyp segmentation, multimodal 3D segmentation, and data-efficient pathology analysis.</p>
+                <p>I contributed to lightweight models for polyp segmentation, multimodal 3D medical image segmentation,
+                  and molecular screening from pathology slides.</p>
               </div>
             </article>
           </div>
